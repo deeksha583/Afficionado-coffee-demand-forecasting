@@ -27,6 +27,12 @@ Analysis was undertaken on store sales data for the year 2025 comprising of 149,
 Hell’s Kitchen (store 8) – revenue of $236,511.17, 50,735 sales (71,737 stock sold) giving an average sale value of $4.66.
 Astoria (store 3) – revenue of $232,243.91, 50,599 sales (70,991 stock sold) giving an average sale value of $4.59.
 Lower Manhattan (store 5) – revenue of $230,057.25, 47,782 sales (71,742 stock sold) giving an average sale value of $4.81. Here, average sale value is greatest, suggesting that premium espresso coffee is particularly popular.
+
+### Store Performance
+
+![Total Revenue by Store Location](outputs/figures/store_revenue.png)
+
+
 Significant morning demand occurs between 8:00 and 11:00. This period constitutes around 36% of total store sales. Analysis of hourly peak demand further emphasizes key peak periods for all stores:
 
 ### Peak Hour Demand Results (7:00 AM – 11:00 AM)
@@ -39,7 +45,15 @@ Significant morning demand occurs between 8:00 and 11:00. This period constitute
 | 10:00 AM (Peak Surge) | $88,673.39 | 18,545 | 26,713 |
 | 11:00 AM (Post-Peak Drop) | $46,319.14 | 9,766 | 14,035 |
 
+### Hourly Transactions
+
+![Total Revenue by Store Location](outputs/figures/hourly_transactions.png)
+
 Different products contribute differently to store sales and stock flow. Coffee was the most successful product category with a revenue of $269,952.45 (38.63%) and 89,250 stock sold. This was predominantly due to sales of Barista Espresso and Gourmet Brewed Coffee. Tea followed, with revenue of $196,405.95 (28.11%) and 69,737 stock sold. Again, this was primarily due to sales of Brewed Chai Tea. Bakery and Drinking Chocolate then contributed $82,315.64 (11.78%) and $72,416.00 (10.36%) respectively, with 23,214 and 17,457 stock sold. Finally, Coffee Beans had a revenue of $40,085.25 (5.74%) with 1,828 stocks sold.
+
+### Product Category Breakdown
+
+![Total Revenue by Product Category](outputs/figures/category_revenue.png)
 
 **4. Time Series Development and Feature Generation**
 
@@ -49,6 +63,10 @@ Sales data was converted to store hourly data and 0 values were introduced for o
 
 A time ordered train/test method was used to train models. An 80% train and 20% test forward chaining approach was implemented for each store. Models analyzed for comparison included Naive, Exponential Smoothing (Holt-Winters), SARIMA and XGBoost Gradient Boosting.
 The XGBoost Regressor produced the most accurate results for all stores. It had a Mean Absolute Error (MAE) of 207.23, Root Mean Squared Error (RMSE) of 280.67 and Mean Absolute Percentage Error (MAPE) of 6.77%. Furthermore, peak demand was successfully recognized with over 93% accuracy within the key morning peak period of 8:00-11:00. 95% Prediction Intervals (denoting a ±15% confidence range) were also produced to represent both favorable and unfavorable demand situations. The upper interval is utilized to appropriately staff stores during peak periods so as to avoid long queues. Likewise, the lower interval is used to determine optimal stock levels for food items, so as to limit food wastage.
+
+### Forecast & 95% Prediction Intervals
+
+![Store Forecast and Prediction Intervals](outputs/figures/forecast_intervals.png)
 
 **6. Management Recommendations and Conclusion**
 
