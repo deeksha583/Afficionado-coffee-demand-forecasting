@@ -30,8 +30,7 @@ Lower Manhattan (store 5) – revenue of $230,057.25, 47,782 sales (71,742 stock
 
 ### Store Performance
 
-![Total Revenue by Store Location](outputs/figures/store_revenue.png)
-
+![Total Revenue by Store](https://raw.githubusercontent.com/deeksha583/Afficionado-coffee-demand-forecasting/main/outputs/figures/store_revenue.png)
 
 Significant morning demand occurs between 8:00 and 11:00. This period constitutes around 36% of total store sales. Analysis of hourly peak demand further emphasizes key peak periods for all stores:
 
@@ -47,13 +46,13 @@ Significant morning demand occurs between 8:00 and 11:00. This period constitute
 
 ### Hourly Transactions
 
-![Total Revenue by Store Location](outputs/figures/hourly_transactions.png)
+![Hourly Transactions](https://raw.githubusercontent.com/deeksha583/Afficionado-coffee-demand-forecasting/main/outputs/figures/hourly_transactions.png)
 
 Different products contribute differently to store sales and stock flow. Coffee was the most successful product category with a revenue of $269,952.45 (38.63%) and 89,250 stock sold. This was predominantly due to sales of Barista Espresso and Gourmet Brewed Coffee. Tea followed, with revenue of $196,405.95 (28.11%) and 69,737 stock sold. Again, this was primarily due to sales of Brewed Chai Tea. Bakery and Drinking Chocolate then contributed $82,315.64 (11.78%) and $72,416.00 (10.36%) respectively, with 23,214 and 17,457 stock sold. Finally, Coffee Beans had a revenue of $40,085.25 (5.74%) with 1,828 stocks sold.
 
 ### Product Category Breakdown
 
-![Total Revenue by Product Category](outputs/figures/category_revenue.png)
+![Category Revenue](https://raw.githubusercontent.com/deeksha583/Afficionado-coffee-demand-forecasting/main/outputs/figures/category_revenue.png)
 
 **4. Time Series Development and Feature Generation**
 
@@ -66,7 +65,7 @@ The XGBoost Regressor produced the most accurate results for all stores. It had 
 
 ### Forecast & 95% Prediction Intervals
 
-![Store Forecast and Prediction Intervals](outputs/figures/forecast_intervals.png)
+![Forecast and Prediction Intervals](https://raw.githubusercontent.com/deeksha583/Afficionado-coffee-demand-forecasting/main/outputs/figures/forecast_intervals.png)
 
 **6. Management Recommendations and Conclusion**
 
