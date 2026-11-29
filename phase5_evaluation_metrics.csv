@@ -1,0 +1,7 @@
+model,metric,value
+Naive baseline,mae,787.8888888888889
+Naive baseline,rmse,1226.9646830016475
+Naive baseline,mape,166.89821987783156
+XGBoost,mae,1545.3236000000002
+XGBoost,rmse,2177.2651031043465
+XGBoost,mape,688.0904105847392

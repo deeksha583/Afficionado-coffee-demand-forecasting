@@ -1,0 +1,10 @@
+store_id,store_location,hour,total_qty,naive_pred,xgb_pred
+3,Astoria,17,4909,4982.0,4740.496
+3,Astoria,18,4894,4909.0,4740.496
+3,Astoria,19,4986,4894.0,4740.496
+5,Lower Manhattan,18,2078,3750.0,3915.4263
+5,Lower Manhattan,19,194,2078.0,3915.4263
+5,Lower Manhattan,20,102,194.0,3915.4263
+8,Hell's Kitchen,18,3854,4041.0,4005.0405
+8,Hell's Kitchen,19,3415,3854.0,4005.0405
+8,Hell's Kitchen,20,778,3415.0,4005.0405

@@ -1,0 +1,5 @@
+model,metric,value
+naive,mae,787.8888888888889
+naive,rmse,1226.9646830016475
+xgboost,mae,1545.3235677083333
+xgboost,rmse,2177.2650913534917

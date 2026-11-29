@@ -1,0 +1,35 @@
+store_id,store_location,hour,total_qty
+3,Astoria,7,5865
+3,Astoria,8,6756
+3,Astoria,9,7055
+3,Astoria,10,7388
+3,Astoria,11,4892
+3,Astoria,12,4955
+3,Astoria,13,4894
+3,Astoria,14,4661
+3,Astoria,15,4754
+3,Astoria,16,4982
+5,Lower Manhattan,6,4516
+5,Lower Manhattan,7,8850
+5,Lower Manhattan,8,8788
+5,Lower Manhattan,9,8922
+5,Lower Manhattan,10,9452
+5,Lower Manhattan,11,4090
+5,Lower Manhattan,12,4191
+5,Lower Manhattan,13,3763
+5,Lower Manhattan,14,4304
+5,Lower Manhattan,15,4594
+5,Lower Manhattan,16,4148
+5,Lower Manhattan,17,3750
+8,Hell's Kitchen,6,2349
+8,Hell's Kitchen,7,4734
+8,Hell's Kitchen,8,9653
+8,Hell's Kitchen,9,9393
+8,Hell's Kitchen,10,9873
+8,Hell's Kitchen,11,5053
+8,Hell's Kitchen,12,3544
+8,Hell's Kitchen,13,3782
+8,Hell's Kitchen,14,3942
+8,Hell's Kitchen,15,3575
+8,Hell's Kitchen,16,3751
+8,Hell's Kitchen,17,4041
