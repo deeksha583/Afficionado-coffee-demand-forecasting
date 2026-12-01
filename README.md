@@ -14,12 +14,18 @@ Coffee demand is highly variable. Morning demand can be extremely high and midda
 **2. Objective**
 
 Despite Afficionado Coffee Roasters having access to detailed sales data for their three New York City locations (Astoria, Hell’s Kitchen and Lower Manhattan), previously the company had no analytical Demand Prediction process and did not measure associated uncertainty. As a result, store management had been unable to effectively anticipate demand and had adopted a one-size-fits-all management style. Moreover, methods were not optimized to address heightened demand periods. Key aims are therefore:
--•	Sales Forecasting
--•	To produce hourly and daily sales forecasts for individual stores
--•	Revenue & Product Insights
--•	To analyze and forecast future revenue and demand for products.
--•	Demand & Risk
--•	To recognize future peak demand periods and utilize associated confidence intervals to inform management.
+
+•	Sales Forecasting
+
+•	To produce hourly and daily sales forecasts for individual stores
+
+•	Revenue & Product Insights
+
+•	To analyze and forecast future revenue and demand for products.
+
+•	Demand & Risk
+
+•	To recognize future peak demand periods and utilize associated confidence intervals to inform management.
 
 **3. Data & Analysis**
 
